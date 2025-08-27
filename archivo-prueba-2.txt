@@ -1,0 +1,1 @@
+Este es un segundo archivo de prueba con más contenido para verificar que el sistema funciona con archivos de diferentes tamaños y tipos.
